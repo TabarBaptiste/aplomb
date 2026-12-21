@@ -1,5 +1,5 @@
 // Change VERSION à chaque modification de l'app : le téléphone récupère alors les nouveaux fichiers.
-const VERSION = 'v1';
+const VERSION = 'v2';
 const FILES = ['./', 'index.html', 'styles.css', 'manifest.webmanifest', 'js/app.js', 'js/data.js', 'js/figure.js', 'js/infos.js', 'js/session.js', 'js/store.js',
   'fonts/barlow-500.woff2', 'fonts/barlow-700.woff2', 'fonts/barlow-sc-700.woff2', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
 const NAME = 'dj-' + VERSION;

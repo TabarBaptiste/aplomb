@@ -4,7 +4,7 @@ Application mobile de séances guidées du soir pour le dos et les jambes, pens�
 
 HTML, CSS et JavaScript. Aucune dépendance, aucune étape de compilation.
 
-Démo : https://dos-et-jambes-app.vercel.app
+Démo : https://aplomb-dos-jambes.vercel.app
 
 ## Fonctionnement
 
