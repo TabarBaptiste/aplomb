@@ -1,4 +1,4 @@
-# Dos solide
+# Aplomb
 
 Application mobile de séances guidées du soir pour le dos et les jambes, pensée pour la lombalgie et la sciatique. Elle se lance depuis un navigateur, s'installe sur l'écran d'accueil du téléphone et marche hors ligne.
 
